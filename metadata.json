@@ -1,0 +1,6 @@
+{
+  "name": "Crazy Camper: Fricamping- & Batterikalkylatorn",
+  "description": "100 % gratis verktyg för husbil, plåtis och husvagn. Räkna ut hur många dygn batteri, solceller, gasol och vatten räcker utan elstolpe.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

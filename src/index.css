@@ -1,0 +1,92 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Tactile Scandinavian outdoor range input */
+input[type="range"].camper-range {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 100%;
+  height: 8px;
+  border-radius: 9999px;
+  background: #E4E0D5;
+  outline: none;
+  cursor: pointer;
+}
+
+input[type="range"].camper-range:focus-visible {
+  box-shadow: 0 0 0 3px rgba(31, 78, 61, 0.25);
+}
+
+input[type="range"].camper-range::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #1F4E3D;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 6px rgba(28, 36, 32, 0.22);
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease;
+}
+
+input[type="range"].camper-range::-webkit-slider-thumb:hover {
+  transform: scale(1.08);
+  background: #173C2E;
+}
+
+input[type="range"].camper-range::-webkit-slider-thumb:active {
+  transform: scale(0.96);
+}
+
+input[type="range"].camper-range::-moz-range-thumb {
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #1F4E3D;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 6px rgba(28, 36, 32, 0.22);
+  cursor: pointer;
+  transition: transform 150ms cubic-bezier(0.16, 1, 0.3, 1), background-color 150ms ease;
+}
+
+/* Warm amber variant for solar / gas sliders */
+input[type="range"].camper-range-amber::-webkit-slider-thumb {
+  background: #C26A0E;
+}
+input[type="range"].camper-range-amber::-webkit-slider-thumb:hover {
+  background: #9A5209;
+}
+input[type="range"].camper-range-amber::-moz-range-thumb {
+  background: #C26A0E;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
